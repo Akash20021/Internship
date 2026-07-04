@@ -1,0 +1,16 @@
+
+DAY 14 MINI PROJECT
+
+Processing Steps
+
+1. Loaded Image
+2. Converted to Grayscale
+3. Histogram Equalization
+4. Gaussian Blur
+5. Thresholding
+6. Edge Detection
+7. Contour Detection
+
+Objects Detected : 1
+
+Project Completed Successfully

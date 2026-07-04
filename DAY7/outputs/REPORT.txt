@@ -1,0 +1,16 @@
+
+DAY 7 MINI PROJECT
+
+Completed:
+✔ Annotation
+✔ Resize
+✔ Rotate
+✔ Flip
+✔ Crop
+✔ Blend
+✔ Mask
+✔ Inverted Mask
+✔ Gradient Mask
+✔ Master Collage
+
+Status : SUCCESS
